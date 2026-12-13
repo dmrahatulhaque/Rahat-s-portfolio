@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Rahat's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <p class="site-title">Rahat's Portfolio</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="road"></div>
+<main>
+  <section>
+    <h1>Contact me</h1>
+    <p class="lead">Send me a message or feedback using the form.</p>
+  </section>
+
+  <div class="contact-layout">
+    <form id="contactForm" action="#" method="post">
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="field">
+        <label for="message">Message or feedback</label>
+        <textarea id="message" name="message" placeholder="Write your message here"></textarea>
+      </div>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <label><input type="checkbox" name="interests" value="web-design"> Web Design</label>
+        <label><input type="checkbox" name="interests" value="programming"> Programming</label>
+        <label><input type="checkbox" name="interests" value="database"> Database</label>
+        <label><input type="checkbox" name="interests" value="ai-gis"> AI and GIS</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferred contact method</legend>
+        <label><input type="radio" name="contact-method" value="email" checked> Email</label>
+        <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="department">Department</label>
+        <select id="department" name="department">
+          <option value="">Select your department</option>
+          <option value="cse">Computer Science and Engineering</option>
+          <option value="eee">Electrical and Electronic Engineering</option>
+          <option value="bba">Business Administration</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div class="buttons">
+        <button type="submit">Send message</button>
+        <button type="reset">Reset form</button>
+        <button type="button" class="alert-btn" onclick="alert('Hello! Thanks for visiting my portfolio.')">Alert</button>
+      </div>
+      <p id="thanks" role="status">Thank you! Your message has been received.</p>
+    </form>
+
+    <aside class="highlight">
+      <h3>Direct contact</h3>
+      <p><strong>Email:</strong><br><a href="mailto:mdrahatulhaque@gmail.com">mdrahatulhaque@gmail.com</a></p>
+      <p><strong>Phone:</strong><br><a href="tel:01813864144">01813864144</a></p>
+      <p><strong>Address:</strong><br>Leading University, Kamalbazar, Sylhet</p>
+    </aside>
+  </div>
+
+  <script>
+    // Static site: show a confirmation instead of sending data to a server
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("thanks").style.display = "block";
+      this.reset();
+    });
+  </script>
+</main>
+<footer>
+  <p>&copy; 2026 Md Rahatul Haque. All rights reserved.</p>
+</footer>
+</body></html>
